@@ -9,7 +9,7 @@ Upstream ships .deb / COPR / Snap only; this packages it for NixOS.
 In the machine's flake:
 
 ```nix
-inputs.battery-health-center.url = "git+https://github.com/connor-dobbins/battery-health-center-nix";
+inputs.battery-health-center.url = "github:connor-dobbins/battery-health-center-nix";
 inputs.battery-health-center.inputs.nixpkgs.follows = "nixpkgs";
 ```
 
@@ -22,13 +22,8 @@ inputs.battery-health-center.nixosModules.default
 
 Rebuild. The app appears as **Battery Health Center**.
 
-The repo is **private**, so use `git+https://` (git's credential helper, e.g. `gh auth git-credential`,
-authenticates). `github:` 404s unless nix has `access-tokens` set. In connor's fleet, root on the
-laptops (`sudo nixos-rebuild`) has no GitHub creds and gets the locked source from vigilance's
-harmonia cache instead, so vigilance must build first (the normal update order).
-
 Just the package (no services/polkit, so charge limits won't work):
-`nix run git+https://github.com/connor-dobbins/battery-health-center-nix`
+`nix run github:connor-dobbins/battery-health-center-nix`
 
 ## What the module turns on
 
