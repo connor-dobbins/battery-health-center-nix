@@ -1,0 +1,45 @@
+{
+  "nodes": {
+    "battery-health-center-src": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1795150523,
+        "narHash": "sha256-aEtYXnvtmv9gpXPoGw2zLl2bBHAIRm0zLZ0Sc2LE/io=",
+        "owner": "arios4k",
+        "repo": "battery-health-center",
+        "rev": "3c1ec80d8f614410fab89d5bc4c54fedc719c982",
+        "type": "github"
+      },
+      "original": {
+        "owner": "arios4k",
+        "ref": "v0.7.0",
+        "repo": "battery-health-center",
+        "type": "github"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1796087880,
+        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "battery-health-center-src": "battery-health-center-src",
+        "nixpkgs": "nixpkgs"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
